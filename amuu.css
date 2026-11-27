@@ -1,0 +1,36 @@
+.amu {
+  height: 1500px;
+  width: 760px;
+  background-color: yellow;
+  /* position: relative; */
+}
+.ami {
+  height: 100px;
+  background-color: rgb(255, 255, 0);
+  opacity: 1;
+  width: 100px;
+  margin: 10px;
+  color: white;
+  transition: background-color ease-in 1s;
+}
+.ami:hover {
+  background-color: red;
+  color: aquamarine;
+}
+#thrd {
+  background-color: antiquewhite;
+  position: sticky;
+  /* bottom: 10px; */
+  top: 160px;
+  left: 25px;
+}
+
+div {
+  background-color: antiquewhite;
+  display: inline;
+}
+#sdt {
+  background-color: yellow;
+  width: 100px;
+  display: inline;
+}
