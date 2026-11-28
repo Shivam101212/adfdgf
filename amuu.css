@@ -27,12 +27,17 @@
 
 div {
   background-color: antiquewhite;
-  display: inline;
+  display: block;
 }
 #sdt {
   /* background-color: yellow;/ */
   background-color: pink;
   color: yellow;
   width: 100px;
-  display: inline;
+  display: block;
+}
+.fttt {
+  background-color: yellow;
+  height: 500px;
+  width: 250px;
 }
